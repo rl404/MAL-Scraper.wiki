@@ -1,0 +1,15 @@
+Mal-scraper Wiki
+- Wiki Home
+- Installation and Usage
+- Method
+  - getInfo()
+  - getCharacter()
+  - getPeople()
+  - getCharacterStaff()
+  - searchAnime()
+  - searchManga()
+  - searchCharacter()
+  - searchPeople()
+  - getSeason()
+  - getTopAnime()
+  - getTopManga()
