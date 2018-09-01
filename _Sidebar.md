@@ -2,7 +2,7 @@ Mal-scraper Wiki
 - [Wiki Home]()
 - [Installation and Usage](Installation-and-Usage)
 - Method
-  - getInfo()
+  - [getInfo()](getInfo())
   - getCharacter()
   - getPeople()
   - getCharacterStaff()
