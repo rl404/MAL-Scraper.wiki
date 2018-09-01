@@ -1,6 +1,6 @@
 Mal-scraper Wiki
-- Wiki Home
-- Installation and Usage
+- [Wiki Home]()
+- [Installation and Usage](Installation-and-Usage)
 - Method
   - getInfo()
   - getCharacter()
