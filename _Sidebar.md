@@ -4,8 +4,8 @@ Mal-scraper Wiki
 - Method
   - [getInfo()](getInfo())
   - [getCharacter()](getCharacter())
-  - getPeople()
-  - getCharacterStaff()
+  - [getPeople()](getPeople())
+  - [getCharacterStaff()](getCharacterStaff())
   - searchAnime()
   - searchManga()
   - searchCharacter()
