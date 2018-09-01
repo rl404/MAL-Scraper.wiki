@@ -3,7 +3,7 @@ Mal-scraper Wiki
 - [Installation and Usage](Installation-and-Usage)
 - Method
   - [getInfo()](getInfo())
-  - getCharacter()
+  - [getCharacter()](getCharacter())
   - getPeople()
   - getCharacterStaff()
   - searchAnime()
