@@ -1,5 +1,5 @@
 Mal-scraper Wiki
-- [Wiki Home]()
+- [Wiki Home](Home)
 - [Installation and Usage](Installation-and-Usage)
 - Method
   - General
