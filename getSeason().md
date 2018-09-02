@@ -36,7 +36,7 @@ member | string | How many users are the member of the anime
 score | string | Average score of the anime
 
 #### Producer Data Model 
- Property | Type | Description
+Property | Type | Description
 --- | --- | ---
 id | string | ID of the producer in MyAnimeList
 name | string | Name of the producer
