@@ -2,14 +2,19 @@ Mal-scraper Wiki
 - [Wiki Home]()
 - [Installation and Usage](Installation-and-Usage)
 - Method
-  - [getInfo()](getInfo())
-  - [getCharacter()](getCharacter())
-  - [getPeople()](getPeople())
-  - [getCharacterStaff()](getCharacterStaff())
-  - [searchAnime()](searchAnime())
-  - [searchManga()](searchManga())
-  - [searchCharacter()](searchCharacter())
-  - [searchPeople()](searchPeople())
-  - [getSeason()](getSeason())
-  - [getTopAnime()](getTopAnime())
-  - [getTopManga()](getTopManga())
+  - General
+    - [getInfo()](getInfo())
+    - [getCharacter()](getCharacter())
+    - [getPeople()](getPeople())
+  - Detail
+    - [getCharacterStaff()](getCharacterStaff())
+  - Search
+    - [searchAnime()](searchAnime())
+    - [searchManga()](searchManga())
+    - [searchCharacter()](searchCharacter())
+    - [searchPeople()](searchPeople())
+  - Seasonal
+    - [getSeason()](getSeason())
+  - Top List
+    - [getTopAnime()](getTopAnime())
+    - [getTopManga()](getTopManga())
