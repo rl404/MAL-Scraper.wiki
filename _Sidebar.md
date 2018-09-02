@@ -6,6 +6,9 @@ Mal-scraper Wiki
     - [getInfo()](getInfo())
     - [getCharacter()](getCharacter())
     - [getPeople()](getPeople())
+    - [getStudioProducer()](getStudioProducer())
+    - [getMagazine()](getMagazine())
+    - [getGenre()](getGenre())
   - Detail
     - [getCharacterStaff()](getCharacterStaff())
   - Search
