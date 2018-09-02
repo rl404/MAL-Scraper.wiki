@@ -11,5 +11,5 @@ Mal-scraper Wiki
   - [searchCharacter()](searchCharacter())
   - [searchPeople()](searchPeople())
   - [getSeason()](getSeason())
-  - getTopAnime()
-  - getTopManga()
+  - [getTopAnime()](getTopAnime())
+  - [getTopManga()](getTopManga())
