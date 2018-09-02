@@ -17,7 +17,7 @@ $myInfo = $myScraper->getCharacterStaff('anime', 1);
 ```
 
 ### Return
-JSON of a [response](response-data) with [character and staff data model](#character-and-staff-data-model) as dat
+JSON of a [response](response-data) with [character and staff data model](#character-and-staff-data-model) as data.
 
 #### Character and Staff Data Model
 Property | Type | Description
