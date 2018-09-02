@@ -6,7 +6,7 @@ Mal-scraper Wiki
   - [getCharacter()](getCharacter())
   - [getPeople()](getPeople())
   - [getCharacterStaff()](getCharacterStaff())
-  - searchAnime()
+  - [searchAnime()](searchAnime())
   - searchManga()
   - searchCharacter()
   - searchPeople()
