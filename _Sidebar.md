@@ -8,7 +8,7 @@ Mal-scraper Wiki
   - [getCharacterStaff()](getCharacterStaff())
   - [searchAnime()](searchAnime())
   - [searchManga()](searchManga())
-  - searchCharacter()
+  - [searchCharacter()](searchCharacter())
   - searchPeople()
   - getSeason()
   - getTopAnime()
