@@ -112,16 +112,21 @@ type | string | Either anime or manga
 #### Character Data Model
 Property | Type | Description
 --- | --- | ---
+id | string | ID of the Character in MyAnimeList
 name | string | Name of the character
 role | string | Role of the character (Main, Supporting, etc)
+image | string | Image of the character
+va_id | string | ID of the voice actor/actress in MyAnimeList
 va_name | string | Name of the voice actor/actress
 va_role | string | Role of the VA (Japanese, English, etc)
 
 #### Staff Data Model
 Property | Type | Description
 --- | --- | ---
+id | string | ID of the staff in MyAnimeList
 name | string | Name of the staff
 role | string | Role of the staff (Producer, Director, etc)
+image | string | Image of the staff
 
 #### Song Data Model
 Property | Type | Description
