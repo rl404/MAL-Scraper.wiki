@@ -9,8 +9,12 @@ Mal-scraper Wiki
     - [getStudioProducer()](getStudioProducer())
     - [getMagazine()](getMagazine())
     - [getGenre()](getGenre())
-  - Detail
+  - Additional Information
     - [getCharacterStaff()](getCharacterStaff())
+    - [getStat()](getStat())
+    - [getPicture()](getPicture())
+    - [getCharacterPicture()](getCharacterPicture())
+    - [getPeoplePicture()](getPeoplePicture())
   - List
     - [getAllAnimeGenre()](getAllAnimeGenre())
     - [getAllMangaGenre()](getAllMangaGenre())
