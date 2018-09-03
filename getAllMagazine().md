@@ -21,4 +21,4 @@ Property | Type | Description
 --- | --- | ---
 id | string | ID of the magazine in MyAnimeList
 name | string | Name of the magazine
-count | string | How many manga produced by this studio/producer
+count | string | How many manga produced/serialized by this manga
