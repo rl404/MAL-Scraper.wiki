@@ -11,6 +11,11 @@ Mal-scraper Wiki
     - [getGenre()](getGenre())
   - Detail
     - [getCharacterStaff()](getCharacterStaff())
+  - List
+    - [getAllAnimeGenre()](getAllAnimeGenre())
+    - [getAllMangaGenre()](getAllMangaGenre())
+    - [getAllStudioProducer()](getAllStudioProducer())
+    - [getAllMagazine()](getAllMagazine())
   - Search
     - [searchAnime()](searchAnime())
     - [searchManga()](searchManga())
