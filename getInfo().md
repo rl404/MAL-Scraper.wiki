@@ -38,6 +38,7 @@ genres | array | An array of [common data model](#common-data-model)
 duration | string | Duration of each episode
 rating | string | The rating of the anime (e.g: R18+..)
 score | string | Average score of the anime
+voter | string | How many users giving their score
 rank | string | Rank of the anime
 popularity | string | Rank of popularity of the anime
 members | string | How many users who are the member of the anime
@@ -58,17 +59,18 @@ cover | string | URL to the manga cover
 type | string | Type of the manga (Manga, Novel, etc)
 volumes | string | Number of manga volume
 chapters | string | Number of manga chapter
-status | string | Status of the anime (Publishing, Finished, etc)
+status | string | Status of the manga (Publishing, Finished, etc)
 published | array | An array of [date data model](#date-data-model)
 genres | array | An array of [common data model](#common -data-model)
 authors | array | An array of [common data model](#common-data-model)
 serialization | string | Magazine who serialize the manga
-score | string | Average score of the anime
-rank | string | Rank of the anime
-popularity | string | Rank of popularity of the anime
-members | string | How many users who are the member of the anime
-favorite | string | How many users who favorite the anime
-synopsis | string | Synopsis of the anime
+score | string | Average score of the manga
+voter | string | How many users giving their score
+rank | string | Rank of the manga
+popularity | string | Rank of popularity of the manga
+members | string | How many users who are the member of the manga
+favorite | string | How many users who favorite the manga
+synopsis | string | Synopsis of the manga
 related | array | An array of [related data model](#related-data-model)
 character | array | An array of [character data model](#character-data-model)
 staff | array | An empty array
@@ -90,8 +92,8 @@ end | string | Ending date (yyyy-mm-dd)
 #### Common Data Model
 Property | Type | Description
 --- | --- | ---
+id | string | ID
 name | string | Name
-link | string | URL
 
 #### Related Data Model
 > Key array can be anything depend on the related type (adaptation, side story, spin-off, etc)
