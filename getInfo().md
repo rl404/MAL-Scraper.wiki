@@ -61,7 +61,7 @@ volumes | string | Number of manga volume
 chapters | string | Number of manga chapter
 status | string | Status of the manga (Publishing, Finished, etc)
 published | array | An array of [date data model](#date-data-model)
-genres | array | An array of [common data model](#common -data-model)
+genres | array | An array of [common data model](#common-data-model)
 authors | array | An array of [common data model](#common-data-model)
 serialization | string | Magazine who serialize the manga
 score | string | Average score of the manga
