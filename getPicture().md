@@ -11,9 +11,9 @@ id | integer | ID of the anime or manga
 ```php
 $myScraper = new MalScraper();
 
-$myPicture = $myScraper::getPicture();
+$myPicture = $myScraper::getPicture('anime', 1);
 // or
-$myPicture = $myScraper->getPicture();
+$myPicture = $myScraper->getPicture('anime', 1);
 ```
 
 ### Return
