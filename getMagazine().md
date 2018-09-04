@@ -22,6 +22,7 @@ JSON of a [response](response-data) with array of [mangadata model](#manga-data-
 #### Manga Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL of the image
 id | string | ID of the manga in MyAnimeList
 title | string | Title of the manga
 author | array | An array of [author data model](#author-data-model)
