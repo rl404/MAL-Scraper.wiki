@@ -22,9 +22,16 @@ JSON of a [response](#response-data) with [anime data model](#anime-data-model) 
 Property | Type | Description
 --- | --- | ---
 id | string| ID of the anime in MyAnimeList
+cover | string | URL to the anime cover
 title | string | Anime title
 title2 | array | An array of [alternative title data model](#alternative-title-data-model)
-cover | string | URL to the anime cover
+synopsis | string | Synopsis of the anime
+score | string | Average score of the anime
+voter | string | How many users giving their score
+rank | string | Rank of the anime
+popularity | string | Rank of popularity of the anime
+members | string | How many users who are the member of the anime
+favorite | string | How many users who favorite the anime
 type | string | Type of the anime (TV, Movie, OVA, etc)
 episodes | string | Number of anime episode
 status | string | Status of the anime (Finished airing, Currently Airing, etc)
@@ -37,13 +44,6 @@ source | string | On what the anime is based on (e.g: based on a manga...)
 genres | array | An array of [common data model](#common-data-model)
 duration | string | Duration of each episode
 rating | string | The rating of the anime (e.g: R18+..)
-score | string | Average score of the anime
-voter | string | How many users giving their score
-rank | string | Rank of the anime
-popularity | string | Rank of popularity of the anime
-members | string | How many users who are the member of the anime
-favorite | string | How many users who favorite the anime
-synopsis | string | Synopsis of the anime
 related | array | An array of [related data model](#related-data-model)
 character | array | An array of [character data model](#character-data-model)
 staff | array | An array of [staff data model](#staff-data-model)
@@ -53,9 +53,16 @@ song | array | An array of [song data model](#song-data-model)
 Property | Type | Description
 --- | --- | ---
 id | string| ID of the manga in MyAnimeList
+cover | string | URL to the manga cover
 title | string | Manga title
 title2 | array | An array of [alternative title data model](#alternative-title-data-model)
-cover | string | URL to the manga cover
+synopsis | string | Synopsis of the manga
+score | string | Average score of the manga
+voter | string | How many users giving their score
+rank | string | Rank of the manga
+popularity | string | Rank of popularity of the manga
+members | string | How many users who are the member of the manga
+favorite | string | How many users who favorite the manga
 type | string | Type of the manga (Manga, Novel, etc)
 volumes | string | Number of manga volume
 chapters | string | Number of manga chapter
@@ -64,13 +71,6 @@ published | array | An array of [date data model](#date-data-model)
 genres | array | An array of [common data model](#common-data-model)
 authors | array | An array of [common data model](#common-data-model)
 serialization | string | Magazine who serialize the manga
-score | string | Average score of the manga
-voter | string | How many users giving their score
-rank | string | Rank of the manga
-popularity | string | Rank of popularity of the manga
-members | string | How many users who are the member of the manga
-favorite | string | How many users who favorite the manga
-synopsis | string | Synopsis of the manga
 related | array | An array of [related data model](#related-data-model)
 character | array | An array of [character data model](#character-data-model)
 staff | array | An empty array
