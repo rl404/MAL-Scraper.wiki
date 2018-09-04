@@ -23,6 +23,7 @@ JSON of a [response](response-data) with array of [anime data model](#anime-data
 #### Anime Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL of the image
 id | string | ID of the anime in MyAnimeList
 title | string | Title of the anime
 producer | array | An array of [common data model](#common-data-model)
@@ -39,6 +40,7 @@ score | string | Average score of the anime
 #### Manga Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL of the image
 id | string | ID of the manga in MyAnimeList
 title | string | Title of the manga
 author | array | An array of [common data model](#common-data-model)
