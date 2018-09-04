@@ -22,6 +22,7 @@ JSON of a [response](response-data) with array of [search manga data model](#sea
 #### Search Manga Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL to the image
 id | string | ID of the manga in MyAnimeList
 title | string | Title of the manga
 summary | string | Short summary of the manga
