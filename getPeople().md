@@ -29,6 +29,7 @@ family_name | string | Family name of the people
 alternative_name | array | An array of their alternative name
 birthday | string | Birth date of the people
 website | string | URL of their website
+favorite | string | How many users favorite the people
 more | string | More data about the people
 va | array | An array of [voice actor data model](#voice-actor-data-model)
 staff | array | An array of [common data model](#common-data-model)
@@ -58,6 +59,7 @@ role | string | Role of the character in the anime
 #### Common Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL of the image
 id | string | ID of the anime or manga in MyAnimeList
 title | string | Title of the anime or manga
 role | string | Role of the people
