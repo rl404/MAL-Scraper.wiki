@@ -43,12 +43,14 @@ character | array | An array of [character data model](#character-data-model)
 ##### Anime Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL to anime image
 id | string | ID of the anime in MyAnimeList
 title | string | Title of the anime
 
 ##### Character Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL to character image
 id | string | ID of the character in MyAnimeList
 name | string | Name of the character
 role | string | Role of the character in the anime
