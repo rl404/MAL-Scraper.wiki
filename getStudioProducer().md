@@ -22,6 +22,7 @@ JSON of a [response](response-data) with array of [anime data model](#anime-data
 #### Anime Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL of the image
 id | string | ID of the anime in MyAnimeList
 title | string | Title of the anime
 producer | array | An array of [producer data model](#producer-data-model)
