@@ -43,6 +43,7 @@ image | string | URL to the voice actor image
 #### Common Data Model
 Parameter | Type | Description
 --- | --- | ---
+image | string | URL to the image
 id | string | ID of the anime or manga in MyAnimeList
 title | string | Title of the anime or manga
 role | string | Role of the character in the anime or manga (Main, Supporting, etc)
