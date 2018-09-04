@@ -22,6 +22,7 @@ JSON of a [response](response-data) with array of [search anime data model](#sea
 #### Search Anime Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL to the image
 id | string | ID of the anime in MyAnimeList
 title | string | Title of the anime
 summary | string | Short summary of the anime
