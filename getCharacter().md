@@ -22,8 +22,8 @@ JSON of a [response](#response-data) with [character data model](#character-data
 Parameter | Type | Description
 --- | --- | ---
 id | string | ID of the character in MyAnimeList
-nickname | string | Nickname of the character
 image | string | URL to the character image
+nickname | string | Nickname of the character
 name | string | Name of the character
 name_kanji | string | Kanji name of the character
 favorite | string | How many users favorite the character
@@ -35,15 +35,14 @@ mangaography | array | An array of [common data model](#common-data-model)
 #### Voice Actor Data Model
 Parameter | Type | Description
 --- | --- | ---
-image | string | URL to the voice actor image
 id | string | ID of the people in MyAnimeList
 name | string | Name of the people
 role | string | Role of the people (English, Japanese, Italian, etc)
+image | string | URL to the voice actor image
 
 #### Common Data Model
 Parameter | Type | Description
 --- | --- | ---
 id | string | ID of the anime or manga in MyAnimeList
-url | string | URL to MyAnimeList page
 title | string | Title of the anime or manga
 role | string | Role of the character in the anime or manga (Main, Supporting, etc)
