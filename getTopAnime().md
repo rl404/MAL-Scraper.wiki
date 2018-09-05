@@ -36,6 +36,7 @@ JSON of a [response](response-data) with array of [top anime data model](#top-an
 Property | Type | Description
 --- | --- | ---
 rank | string | Rank of the anime in the category
+image | string | URL to the image
 id | string | ID of the anime in MyAnimeList
 title | string | Title of the anime
 type | string | Type of the anime (TV, Movie, OVA, etc)
