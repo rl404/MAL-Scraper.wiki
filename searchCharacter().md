@@ -22,6 +22,7 @@ JSON of a [response](response-data) with array of [search character data model](
 #### Search Character Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL to the image
 id | string | ID of the character in MyAnimeList
 name | string | Name of the character
 anime | array | An array of [common data model](#common-data-model)
