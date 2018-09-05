@@ -36,6 +36,7 @@ JSON of a [response](response-data) with array of [top manga data model](#top-ma
 Property | Type | Description
 --- | --- | ---
 rank | string | Rank of the manga in the category
+image | string | URL to the image
 id | string | ID of the manga in MyAnimeList
 title | string | Title of the manga
 type | string | Type of the manga (Manga, Novel, Oneshot, etc)
