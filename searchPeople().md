@@ -22,6 +22,7 @@ JSON of a [response](response-data) with array of [search people data model](#se
 #### Search People Data Model
 Property | Type | Description
 --- | --- | ---
+image | string | URL of the image
 id | string | ID of the people in MyAnimeList
 name | string | Name of the people
 nickname | string | Nickname of the people
