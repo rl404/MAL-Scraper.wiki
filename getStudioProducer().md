@@ -17,7 +17,7 @@ $myStudio = $myScraper->getStudioProducer(1);
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [anime data model](#anime-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [anime data model](#anime-data-model) as data.
 
 #### Anime Data Model
 Property | Type | Description
