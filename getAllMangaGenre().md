@@ -14,7 +14,7 @@ $myMangaGenre = $myScraper->getAllMangaGenre();
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [manga genre data model](#manga-genre-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [manga genre data model](#manga-genre-data-model) as data.
 
 #### Manga Genre Data Model
 Property | Type | Description
