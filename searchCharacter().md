@@ -17,7 +17,7 @@ $myResult = $myScraper->searchCharacter('shinobu');
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [search character data model](#search-character-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [search character data model](#search-character-data-model) as data.
 
 #### Search Character Data Model
 Property | Type | Description
