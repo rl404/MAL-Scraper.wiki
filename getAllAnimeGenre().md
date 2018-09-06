@@ -14,7 +14,7 @@ $myAnimeGenre = $myScraper->getAllAnimeGenre();
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [anime genre data model](#anime-genre-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [anime genre data model](#anime-genre-data-model) as data.
 
 #### Anime Genre Data Model
 Property | Type | Description
