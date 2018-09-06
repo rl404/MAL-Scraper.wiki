@@ -1,7 +1,7 @@
 Mal-scraper Wiki
-- [Wiki Home](Home)
-- [Installation and Usage](Installation-and-Usage)
-- Method
+- [Wiki Home](home)
+- [Installation and Usage](installation-and-usage)
+- [Method and Response](method-and-response)
   - General
     - [getInfo()](getInfo())
     - [getCharacter()](getCharacter())
