@@ -16,7 +16,7 @@ $myCharacterInfo = $myScraper->getCharacter(1);
 ```
 
 ### Return
-JSON of a [response](#response-data) with [character data model](#character-data-model) as data.
+JSON of a [response](method-and-response#response) with [character data model](#character-data-model) as data.
 
 #### Character Data Model
 Parameter | Type | Description
