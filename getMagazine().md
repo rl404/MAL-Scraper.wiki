@@ -17,7 +17,7 @@ $myMagazine = $myScraper->getMagazine(1);
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [mangadata model](#manga-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [manga data model](#manga-data-model) as data.
 
 #### Manga Data Model
 Property | Type | Description
