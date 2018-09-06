@@ -30,7 +30,7 @@ $myTopManga = $myScraper->getTopManga();
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [top manga data model](#top-manga-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [top manga data model](#top-manga-data-model) as data.
 
 #### Top Manga Data Model
 Property | Type | Description
