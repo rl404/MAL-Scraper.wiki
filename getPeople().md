@@ -16,7 +16,7 @@ $myPeopleInfo = $myScraper->getPeople(1);
 ```
 
 ### Return
-JSON of a [response](response-data) with [people data model](#people-data-model) as data.
+JSON of a [response](method-and-response#response) with [people data model](#people-data-model) as data.
 
 #### People Data Model
 Property | Type | Description
