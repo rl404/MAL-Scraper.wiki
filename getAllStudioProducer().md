@@ -14,7 +14,7 @@ $myStudio = $myScraper->getAllStudio();
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [studio data model](#studio-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [studio data model](#studio-data-model) as data.
 
 #### Studio Data Model
 Property | Type | Description
