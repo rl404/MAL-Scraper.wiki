@@ -17,7 +17,7 @@ $myStat = $myScraper->getStat('anime', 1);
 ```
 
 ### Return
-JSON of a [response](response-data) with [statistic data model](#statistic-data-model) as data.
+JSON of a [response](method-and-response#response) with [statistic data model](#statistic-data-model) as data.
 
 #### Stat Data Model
 Property | Type | Description
