@@ -16,4 +16,4 @@ $myPicture = $myScraper->getCharacterPicture(1);
 ```
 
 ### Return
-JSON of a [response](response-data) with picture URL as data.
+JSON of a [response](method-and-response#response) with picture URL as data.
