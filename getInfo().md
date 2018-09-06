@@ -16,7 +16,7 @@ $myAnimeInfo = $myScraper::getInfo('anime', 1);
 $myAnimeInfo = $myScraper->getInfo('anime', 1);
 ```
 ### Return
-JSON of a [response](method-and-response) with [anime data model](#anime-data-model) or [manga data model](#manga-data-model) as data (depend on your parameter `type`).
+JSON of a [response](method-and-response#response) with [anime data model](#anime-data-model) or [manga data model](#manga-data-model) as data (depend on your parameter `type`).
 
 #### Anime Data Model
 Property | Type | Description
