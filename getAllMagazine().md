@@ -14,7 +14,7 @@ $myMagazine = $myScraper->getAllMagazine();
 ```
 
 ### Return
-JSON of a [response](response-data) with array of [magazine data model](#magazine-data-model) as data.
+JSON of a [response](method-and-response#response) with array of [magazine data model](#magazine-data-model) as data.
 
 #### Magazine Data Model
 Property | Type | Description
