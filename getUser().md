@@ -68,7 +68,8 @@ status | array | An array of [manga status data model](#manga-status-data-model)
 history | array | An array of [history data model](#history-data-model)
 
 ##### Manga Status Data Model
-
+Property | Type | Description
+--- | --- | ---
 reading | string | Total reading manga
 completed | string | Total completed manga
 on_hold | string | Total on hold manga
@@ -99,7 +100,7 @@ people | array | An array of [people data model](#people-data-model)
 Property | Type | Description
 --- | --- | ---
 image | string | URL to the anime or manga image
-id | ID of the anime or manga in MyAnimeList
+id | string | ID of the anime or manga in MyAnimeList
 title | string | Name of the anime or manga
 type | string | Type of anime or manga (TV, Manga, Movie, etc)
 year | string | Year the anime or manga started
