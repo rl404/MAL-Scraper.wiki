@@ -30,3 +30,5 @@ Mal-scraper Wiki
   - Top List
     - [getTopAnime()](getTopAnime())
     - [getTopManga()](getTopManga())
+  - User
+    - [getUser()](getUser())
