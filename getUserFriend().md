@@ -16,7 +16,7 @@ $myUserFriend = $myScraper->getUserFriend('rl404');
 ```
 
 ### Return
-Array data of with [friend data model](#friend-data-model).
+Array data of [friend data model](#friend-data-model).
 
 #### User Data Model
 Property | Type | Description
