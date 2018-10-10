@@ -18,7 +18,7 @@ $myUserFriend = $myScraper->getUserFriend('rl404');
 ### Return
 Array data of [friend data model](#friend-data-model).
 
-#### User Data Model
+#### Friend Data Model
 Property | Type | Description
 --- | --- | ---
 image | string | User image URL
