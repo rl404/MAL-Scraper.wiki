@@ -97,30 +97,23 @@ num_read_volumes| string | How many volumes the user has watched
 manga_title | string | Manga title
 manga_num_chapters | string | How many chapters the manga has
 manga_num_volumes | string | How many episodes the manga has
-manga_publishing_status | string | _1_ is currently publishing. <br>_2_ is finished publishing. <br>_3_ is not airing yet.
-manga_id | string | ID of the anime in MyAnimeList
-manga_magazines | array | List of [common data model](#common-data-model) array
+manga_publishing_status | string | _1_ is currently publishing. <br>_2_ is finished publishing.
+manga_id | string | ID of the manga in MyAnimeList
+manga_magazines | array | List of [magazine data model](#magazine-data-model) array
 manga_url | string | URL to the anime main page
-manga_image_path | string | URL to the anime picture
+manga_image_path | string | URL to the manga picture
 is_added_to_list | unknown | No idea :( (Always empty)
-manga_media_type_string | string | Anime type (TV, OVA, Movie, etc)
-start_date_string | string | Date the user start watching
-finish_date_string | string | Date the user finish watching
-manga_start_date_string | string | Date the anime start airing
-manga_end_date_string | string | Date the anime finish airing
+manga_media_type_string | string | Manga type (Manga, Doujinshi, etc)
+start_date_string | string | Date the user start reading
+finish_date_string | string | Date the user finish reading
+manga_start_date_string | string | Date the manga start publishing
+manga_end_date_string | string | Date the manga finish publishing
 days_string | string | How long the user spent
-storage_string | string | Location the user store the anime (Hard Drive, External HD, DVD/CD, etc)
 retail_string | unknown | No idea :( (Always empty)
-priority_string | string | Priority to watch the anime
+priority_string | string | Priority to read the manga
 
-#### Common Data Model
+#### Magazine Data Model
 Property | Type | Description
 --- | --- | ---
-id | string | ID of the studio or licensor in MyAnimeList
-name | string | Name of the studio or licensor
-
-#### Season Data Model
-Property | Type | Description
---- | --- | ---
-year | string | Year
-season | string | `Spring`, `Summer`, `Fall`, or `Winter`
+id | string | ID of the magazine in MyAnimeList
+name | string | Name of the magazine
