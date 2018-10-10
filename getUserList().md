@@ -92,15 +92,15 @@ status | string | [Manga status](#manga-status)
 score | string | Manga score given by the user
 tags | string | Manga tags given by the user
 is_rereading | string | Is the user currently re-reading the manga.<br>_0_ is no.<br>_1_ is yes.
-num_read_chapters | string | How many chapters the user has watched
-num_read_volumes| string | How many volumes the user has watched
+num_read_chapters | string | How many chapters the user has read
+num_read_volumes| string | How many volumes the user has read
 manga_title | string | Manga title
 manga_num_chapters | string | How many chapters the manga has
-manga_num_volumes | string | How many episodes the manga has
+manga_num_volumes | string | How many volumes the manga has
 manga_publishing_status | string | _1_ is currently publishing. <br>_2_ is finished publishing.
 manga_id | string | ID of the manga in MyAnimeList
 manga_magazines | array | List of [magazine data model](#magazine-data-model) array
-manga_url | string | URL to the anime main page
+manga_url | string | URL to the manga main page
 manga_image_path | string | URL to the manga picture
 is_added_to_list | unknown | No idea :( (Always empty)
 manga_media_type_string | string | Manga type (Manga, Doujinshi, etc)
