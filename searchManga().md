@@ -17,7 +17,7 @@ $myResult = $myScraper->searchManga('clannad');
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [search manga data model](#search-manga-data-model) as data.
+Array data of [search manga data model](#search-manga-data-model).
 
 #### Search Manga Data Model
 Property | Type | Description

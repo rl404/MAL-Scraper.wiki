@@ -16,7 +16,7 @@ $myUser = $myScraper->getUser('rl404');
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with [user data model](#user-data-model) as data.
+Array data of [user data model](#user-data-model).
 
 #### User Data Model
 Property | Type | Description

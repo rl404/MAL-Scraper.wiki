@@ -17,7 +17,7 @@ $myResult = $myScraper->searchAnime('clannad');
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [search anime data model](#search-anime-data-model) as data.
+Array data of [search anime data model](#search-anime-data-model).
 
 #### Search Anime Data Model
 Property | Type | Description

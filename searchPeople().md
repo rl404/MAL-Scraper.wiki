@@ -17,7 +17,7 @@ $myResult = $myScraper->searchPeople('hanazawa');
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [search people data model](#search-people-data-model) as data.
+Array data of [search people data model](#search-people-data-model).
 
 #### Search People Data Model
 Property | Type | Description

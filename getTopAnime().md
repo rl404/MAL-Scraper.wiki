@@ -30,7 +30,7 @@ $myTopAnime = $myScraper->getTopAnime();
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [top anime data model](#top-anime-data-model) as data.
+Array data of [top anime data model](#top-anime-data-model).
 
 #### Top Anime Data Model
 Property | Type | Description

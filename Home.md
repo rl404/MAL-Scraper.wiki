@@ -2,7 +2,7 @@
 
 > Scrap everything from MyAnimeList website
 
-_Mal-Scraper_ is an unofficial PHP API which scrap and parse page source of [MyAnimeList](https://myanimelist.net/). 
+_Mal-Scraper_ is an unofficial PHP API which scrap and parse page source of [MyAnimeList](https://myanimelist.net/).
 
 Well, it is created to help people get MyAnimeList data without relying on MyAnimeList since they disabled/closed their API. It's working as long as the web is up and we can get its page source.
 
@@ -18,7 +18,7 @@ _Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-pa
 - Get seasonal anime
 - Get list of top anime from various categories (all, airing, upcoming, etc) (pagination supported)
 - Get list of top manga from various categories (all, manga, novel, etc) (pagination supported)
-- Get information of user profile
+- Get information of user profile, friends, history, and anime/manga list
 - Caching (using [Simple-PHP-Cache library](https://github.com/cosenary/Simple-PHP-Cache))
 - Convertable return to http response (for API)
 

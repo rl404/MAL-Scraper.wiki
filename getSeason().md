@@ -17,7 +17,7 @@ $mySeason = $myScraper->getSeason(2018, 'spring');
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [seasonal anime data model](#seasonal-anime-data-model) as data.
+Array data of [seasonal anime data model](#seasonal-anime-data-model).
 
 #### Seasonal Anime Data Model
 Property | Type | Description
@@ -36,7 +36,7 @@ airing_start | string | Date of the airing start
 member | string | How many users are the member of the anime
 score | string | Average score of the anime
 
-#### Producer Data Model 
+#### Producer Data Model
 Property | Type | Description
 --- | --- | ---
 id | string | ID of the producer in MyAnimeList

@@ -18,7 +18,7 @@ $myGenre = $myScraper->getGenre('anime', 1);
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [anime data model](#anime-data-model) or [manga data model](#manga-data-model) as data (depend on your parameter `type`).
+Array data of [anime data model](#anime-data-model) or [manga data model](#manga-data-model) (depend on your parameter `type`).
 
 #### Anime Data Model
 Property | Type | Description
@@ -54,7 +54,7 @@ airing_start | string | Date of the airing start
 member | string | How many users are the member of the anime
 score | string | Average score of the anime
 
-#### Common Data Model 
+#### Common Data Model
 Property | Type | Description
 --- | --- | ---
 id | string | ID of the studio/producer/people in MyAnimeList

@@ -17,7 +17,7 @@ $myStudio = $myScraper->getStudioProducer(1);
 ```
 
 ### Return
-JSON of a [response](method-and-response#response) with array of [anime data model](#anime-data-model) as data.
+Array data of [anime data model](#anime-data-model).
 
 #### Anime Data Model
 Property | Type | Description
@@ -36,7 +36,7 @@ airing_start | string | Date of the airing start
 member | string | How many users are the member of the anime
 score | string | Average score of the anime
 
-#### Producer Data Model 
+#### Producer Data Model
 Property | Type | Description
 --- | --- | ---
 id | string | ID of the producer in MyAnimeList
