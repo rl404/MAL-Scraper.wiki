@@ -51,9 +51,9 @@ num_watched_episodes | string | How many episodes the user has watched
 anime_title | string | Anime title
 anime_num_episodes | string | How many episodes the anime has
 anime_airing_status | string | _1_ is currently airing. <br>_2_ is finished airing. <br>_3_ is not airing yet.
-anime_id | string | Id of the anime in MyAnimeList
-anime_studios | array | List of [studio data model](#studio-data-model) array
-anime_licensors | array | List of [licensor data model](#licensor-data-model) array
+anime_id | string | ID of the anime in MyAnimeList
+anime_studios | array | List of [common data model](#common-data-model) array
+anime_licensors | array | List of [common data model](#common-data-model) array
 anime_season | array | Array of [season data model](#season-data-model)
 has_episode_video | string | Does the anime has episode video.<br>_0_ is no.<br>_1_ is yes.
 has_promotion_video | string | Does the anime has promotion video.<br>_0_ is no.<br>_1_ is yes.
@@ -71,3 +71,15 @@ anime_end_date_string | string | Date the anime finish airing
 days_string | string | How long the user spent
 storage_string | string | Location the user store the anime (Hard Drive, External HD, DVD/CD, etc)
 priority_string | string | Priority to watch the anime
+
+#### Common Data Model
+Property | Type | Description
+--- | --- | ---
+id | string | ID of the studio or licensor in MyAnimeList
+name | string | Name of the studio or licensor
+
+#### Season Data Model
+Property | Type | Description
+--- | --- | ---
+year | string | Year
+season | string | `Spring`, `Summer`, `Fall`, or `Winter`
