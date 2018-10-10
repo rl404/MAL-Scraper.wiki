@@ -1,5 +1,5 @@
 ## Installation
-1. `composer require rl404/mal-scraper @dev`
+1. `composer require rl404/mal-scraper 1.2.0`
 2. That's it.
 #### Dependencies
 - PHP 5.3+
@@ -12,7 +12,7 @@
 require "vendor/autoload.php";
 use MalScraper\MalScraper;
 
-// Default (no caching, return json)
+// Default (no caching, return array)
 $myMalScraper = new MalScraper();
 
 // Caching feature
@@ -21,9 +21,8 @@ $myMalScraper = new MalScraper([
     'cache_time' => 3600        // (optional) caching time in seconds (1 day as default)
 ]);
 
-// Return array
+// Return http response json
 $myMalScraper = new MalScraper([
-    'to_array' => true,         // convert return to array
-    'data_only' => true         // (optional) return data only
+    'to_api' => true,         	// convert return to http response
 ]);
 ```
