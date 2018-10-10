@@ -13,7 +13,7 @@ Top List | Get list of top anime or manga of desired category.
 _*Detail of all methods can be accessed from the sidebar_
 
 ## Response
-All methods will return a json type with this format:
+If you turn on the `to_api` function, all methods will return a json type with this format:
 
 Key | Description
 --- | ---
@@ -26,4 +26,5 @@ Status | Description
 --- | ---
 200 | Success.
 400 | Bad request. Usually in **search** method, when the query search length is less than 3.
+403 | Forbidden. If you are using `getUserList()` and the user list is private. There is nothing you can do except ask the user to set their list to public.
 404 | Page not found. Page you request from doesn't exist in MyAnimeList. (example: [this](https://myanimelist.net/anime/2)) Try checking the parameter you send to the method if it's actually exist in MyAnimeList.
