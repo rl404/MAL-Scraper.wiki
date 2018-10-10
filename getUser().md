@@ -1,5 +1,5 @@
 ### Description
-Getting information is user profile from page like [this](https://myanimelist.net/profile/rl404).
+Getting information of user profile from page like [this](https://myanimelist.net/profile/rl404).
 
 ### Parameter
 Parameter | Type | Description
