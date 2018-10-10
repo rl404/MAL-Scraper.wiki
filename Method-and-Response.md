@@ -1,4 +1,6 @@
 ## Method
+All method will return an `array` of result if success or a string of message if error or failed.
+
 Method can be separated into 6 general functions:
 
 Function | Description
