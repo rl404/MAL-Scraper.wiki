@@ -4,10 +4,10 @@ Getting list of top manga from page like [this](https://myanimelist.net/topmanga
 ### Parameter
 Parameter | Type | Description
 --- | --- | ---
-type | integer | (Optional) Category of top manga
+type | integer | (Optional) Category of [top manga](#top-manga-categories)
 page | integer | (Optional) Page number of the result (1 as default)
 
-#### Top Anime Categories
+#### Top Manga Categories
 Category | Description
 :---: | ---
 0 | All
