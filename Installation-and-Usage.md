@@ -1,5 +1,5 @@
 ## Installation
-1. `composer require rl404/mal-scraper 1.2.0`
+1. `composer require rl404/mal-scraper 1.3.0`
 2. That's it.
 #### Dependencies
 - PHP 5.3+
