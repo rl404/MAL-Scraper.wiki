@@ -25,6 +25,7 @@ Mal-scraper Wiki
     - [searchManga()](searchManga())
     - [searchCharacter()](searchCharacter())
     - [searchPeople()](searchPeople())
+    - [searchUser()](searchUser())
   - Seasonal
     - [getSeason()](getSeason())
   - Top List
@@ -35,3 +36,4 @@ Mal-scraper Wiki
     - [getUserFriend()](getUserFriend())
     - [getUserHistory()](getUserHistory())
     - [getUserList()](getUserList())
+    - [getUserCover()](getUserCover())
