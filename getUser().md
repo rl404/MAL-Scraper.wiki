@@ -88,6 +88,9 @@ image | string | URL to the anime or manga image
 id | string | ID of anime or manga in MyAnimeList
 title | string | Name of the anime or manga
 date | string | When the user watch or read
+status | string | Status of the anime or manga (watching, completed, on-hold, etc)
+progress | string | Update progress of the anime or manga
+score | string | Score given to the anime or manga
 
 #### Favorite Data Model
 Property | Type | Description
