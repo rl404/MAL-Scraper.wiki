@@ -6,10 +6,10 @@ _Mal-Scraper_ is an unofficial PHP API which scrap and parse page source of [MyA
 
 Well, it is created to help people get MyAnimeList data without relying on MyAnimeList since they disabled/closed their API. It's working as long as the web is up and we can get its page source.
 
-_Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-parser) HTML DOM parser and inspired by [Kylart's](https://github.com/Kylart/MalScraper) and  [Jikan's](https://github.com/jikan-me/jikan) API.
+_Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-parser) HTML DOM parser and inspired by [Kylart's](https://github.com/Kylart/MalScraper) and [Jikan's](https://github.com/jikan-me/jikan) API.
 
 ### Features
-- Get general information of anime, manga, charater (from anime and manga), or people (voice actor, author, staff, etc)
+- Get general information of anime, manga, character (from anime and manga), or people (voice actor, author, staff, etc)
 - Get additional information of anime or manga character and staff, statistic and score, or picture
 - Get list of anime or manga of selected studio/producer, magazine, or genre
 - Get list of all anime or manga genre, anime studio/producer or manga magazine
@@ -22,6 +22,8 @@ _Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-pa
 - Get all anime/manga cover from user list
 - Caching (using [Simple-PHP-Cache library](https://github.com/cosenary/Simple-PHP-Cache))
 - Convertable return to http response (for API)
+- (Bonus) Get all anime/manga cover from user list
+_More will be coming soon..._
 
 ## Contributing
 1. Fork it!
