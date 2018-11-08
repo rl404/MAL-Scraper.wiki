@@ -1,11 +1,8 @@
 ## Installation
-1. `composer require rl404/mal-scraper 1.3.0`
+1. `composer require rl404/mal-scraper`
 2. That's it.
 #### Dependencies
-- PHP 5.3+
-- [HTML DOM Parser](https://github.com/sunra/php-simple-html-dom-parser)
-
- > If you are using PHP 7.1+, please fix the DOM parser in `vendor\sunra\php-simple-html-dom-parser\Src\Sunra\PhpSimple\simplehtmldom_1_5\simple_html_dom.php` like [this](https://github.com/sunra/php-simple-html-dom-parser/issues/59)
+- PHP 5.4+
 
 ## Usage
 ```php
@@ -26,3 +23,6 @@ $myMalScraper = new MalScraper([
     'to_api' => true,         	// convert return to http response
 ]);
 ```
+
+## Method
+List of methods can be seen on the wiki side bar.
