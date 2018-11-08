@@ -11,6 +11,7 @@ List | Get list of all name of the desired category.
 Search | Get list of result from searching particular category.
 Seasonal | Get list of seasonal anime from desired season and year.
 Top List | Get list of top anime or manga of desired category.
+User | Get user profile information.
 
 _*Detail of all methods can be accessed from the sidebar_
 
