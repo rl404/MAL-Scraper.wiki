@@ -23,6 +23,3 @@ $myMalScraper = new MalScraper([
     'to_api' => true,         	// convert return to http response
 ]);
 ```
-
-## Method
-List of methods can be seen on the wiki side bar.
