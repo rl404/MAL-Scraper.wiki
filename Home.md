@@ -23,6 +23,7 @@ _Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-pa
 - Caching (using [Simple-PHP-Cache library](https://github.com/cosenary/Simple-PHP-Cache))
 - Convertable return to http response (for API)
 - (Bonus) Get all anime/manga cover from user list
+
 _More will be coming soon..._
 
 ## Contributing
