@@ -34,11 +34,17 @@ recommendation | string | How many recommendation the user made
 blog_post | string | How many blog post the user wrote
 club | string | How many club the user joined
 sns | array | An array of user links
-friend | array | An array of `name` and `image` of friends as key array
+friend | array | An array of [friend data model](#friend-data-model)
 about | string | User 'about me' (in HTML format)
 anime_stat | array | An array of [anime stat data model](#anime-stat-data-model)
 manga_stat | array | An array of [manga stat data model](#manga-stat-data-model)
 favorite | array | An array of [favorite data model](#favorite-data-model)
+
+#### Friend Data Model
+Property | Type | Description
+--- | --- | ---
+count | string | Number of friends
+data | array | An array of `name` and `image` as key array
 
 #### Anime Stat Data Model
 Property | Type | Description
