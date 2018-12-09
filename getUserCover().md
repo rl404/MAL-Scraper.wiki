@@ -12,18 +12,18 @@ style | string | (Optional) The `CSS` template for each cover ([this](https://ra
 This may be a little complex than the other method. These steps will help you to use the method:
 1. Check the `CSS` style for the cover 
 2. Get 1 sample of the code (because they are all the same)
-3. Replace the ID with `[id]` and the image URL with `[url]` <br>
+3. Replace the ID with `{id}` and the image URL with `{url}` <br>
   For example:
     - `#more1{background-image:url(https://myanimelist.cdn-dena.com/images/anime/4/19644.jpg)}` <br>
        change to <br>
-       `#more[id]{background-image:url([url])}`
+       `#more{id}{background-image:url({url})}`
     - `.data.image a[href*="/108989/"]{background-image: url(https://myanimelist.cdn-dena.com/images/manga/2/202712.jpg)}` 
       <br>
       change to <br>
-      `.data.image a[href*="/[id]/"]{background-image: url([url])}`
+      `.data.image a[href*="/{id}/"]{background-image: url({url})}`
     - `tr:hover .animetitle[href*='/37716/']:before{background-image:url(https://myanimelist.cdn-dena.com/images/anime/1889/93555.jpg)}` <br>
       change to <br>
-      `tr:hover .animetitle[href*='/[id]/']:before{background-image:url([url])}`
+      `tr:hover .animetitle[href*='/{id}/']:before{background-image:url({url})}`
     - etc.
 4. Now you get the new shorten style
     > If there is a quote (`'` or `"`) in the new style, just be careful with the quote in method param or it will conflict.
@@ -31,9 +31,9 @@ This may be a little complex than the other method. These steps will help you to
 ```php
 $myScraper = new MalScraper();
 
-$myCover = $myScraper::getUserCover('rl404','anime','tr:hover .animetitle[href*="/[id]/"]:before{background-image:url([url])}');
+$myCover = $myScraper::getUserCover('rl404','anime','tr:hover .animetitle[href*="/{id}/"]:before{background-image:url({url})}');
 // or
-$myCover = $myScraper->getUserCover('rl404','anime','tr:hover .animetitle[href*="/[id]/"]:before{background-image:url([url])}');
+$myCover = $myScraper->getUserCover('rl404','anime','tr:hover .animetitle[href*="/{id}/"]:before{background-image:url({url})}');
 ```
 
 ### Return
