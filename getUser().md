@@ -121,8 +121,9 @@ Property | Type | Description
 image | string | URL to the character image
 id | string | ID of the character in MyAnimeList
 name | string | Name of the character
-anime_id | string | ID of the anime in MyAnimeList
-anime_title | string | Name of the anime
+media_id | string | ID of the anime/manga in MyAnimeList
+media_title | string | Name of the anime/manga
+media_type | string | Either anime or manga
 
 #### People Data Model
 Property | Type | Description
