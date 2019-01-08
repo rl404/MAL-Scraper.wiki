@@ -8,6 +8,8 @@ Well, it is created to help people get MyAnimeList data without relying on MyAni
 
 _Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-parser) HTML DOM parser and inspired by [Kylart's](https://github.com/Kylart/MalScraper) and [Jikan's](https://github.com/jikan-me/jikan) API.
 
+For those who want the **REST API** one, please come [here](https://github.com/rl404/MAL-Scraper-API).
+
 ### Features
 - Get general information of anime, manga, character (from anime and manga), or people (voice actor, author, staff, etc)
 - Get additional information of anime or manga character and staff, statistic and score, or picture
@@ -18,6 +20,7 @@ _Mal-Scraper_ is using [Sunra's](https://github.com/sunra/php-simple-html-dom-pa
 - Get seasonal anime
 - Get list of top anime from various categories (all, airing, upcoming, etc) (pagination supported)
 - Get list of top manga from various categories (all, manga, novel, etc) (pagination supported)
+- Get list of most favorited character and people (pagination supported)
 - Get information of user profile, friends, history, and anime/manga list
 - Get all anime/manga cover from user list
 - Caching (using [Simple-PHP-Cache library](https://github.com/cosenary/Simple-PHP-Cache))
