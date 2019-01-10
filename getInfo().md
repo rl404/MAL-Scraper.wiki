@@ -25,6 +25,7 @@ id | string| ID of the anime in MyAnimeList
 cover | string | URL to the anime cover
 title | string | Anime title
 title2 | array | An array of [alternative title data model](#alternative-title-data-model)
+video | string | Link to watch the promotion video (usually from YouTube)
 synopsis | string | Synopsis of the anime
 score | string | Average score of the anime
 voter | string | How many users giving their score
@@ -56,6 +57,7 @@ id | string| ID of the manga in MyAnimeList
 cover | string | URL to the manga cover
 title | string | Manga title
 title2 | array | An array of [alternative title data model](#alternative-title-data-model)
+video | string | (always empty)
 synopsis | string | Synopsis of the manga
 score | string | Average score of the manga
 voter | string | How many users giving their score
