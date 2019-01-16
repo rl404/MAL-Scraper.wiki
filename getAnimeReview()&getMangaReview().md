@@ -4,7 +4,6 @@ Getting additional review from page like [this](https://myanimelist.net/anime/1/
 ### Parameter
 Parameter | Type | Description
 --- | --- | ---
-type | string | Either `anime` or `manga`
 id | integer | ID of the anime/manga
 page | integer | (Optional) Page number of the review (1 as default)
 
@@ -12,9 +11,9 @@ page | integer | (Optional) Page number of the review (1 as default)
 ```php
 $myScraper = new MalScraper();
 
-$myReview = $myScraper::getReview('anime', 1);
+$myReview = $myScraper::getAnimeReview(1);
 // or
-$myReview = $myScraper->getReview('anime', 1);
+$myReview = $myScraper->getMangaReview(1);
 ```
 
 ### Return
