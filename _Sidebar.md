@@ -17,11 +17,14 @@ Mal-scraper Wiki
     - [getPeoplePicture()](getPeoplePicture())
     - [getVideo()](getVideo())
     - [getEpisode()](getEpisode())
+    - [getAnimeReview()](getAnimeReview())
+    - [getMangaReview()](getMangaReview())
   - List
     - [getAllAnimeGenre()](getAllAnimeGenre())
     - [getAllMangaGenre()](getAllMangaGenre())
     - [getAllStudioProducer()](getAllStudioProducer())
     - [getAllMagazine()](getAllMagazine())
+    - [getAllReview()](getAllReview())
   - Search
     - [searchAnime()](searchAnime())
     - [searchManga()](searchManga())
