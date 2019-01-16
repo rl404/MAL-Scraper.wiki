@@ -18,8 +18,8 @@ Mal-scraper Wiki
     - [getPeoplePicture()](getPeoplePicture())
     - [getVideo()](getVideo())
     - [getEpisode()](getEpisode())
-    - [getAnimeReview()](getAnimeReview())
-    - [getMangaReview()](getMangaReview())
+    - [getAnimeReview()](getAnimeReview() & getMangaReview())
+    - [getMangaReview()](getAnimeReview() & getMangaReview())
   - List
     - [getAllAnimeGenre()](getAllAnimeGenre())
     - [getAllMangaGenre()](getAllMangaGenre())
