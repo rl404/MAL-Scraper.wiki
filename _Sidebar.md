@@ -17,8 +17,7 @@ Mal-scraper Wiki
     - [getPeoplePicture()](getPeoplePicture())
     - [getVideo()](getVideo())
     - [getEpisode()](getEpisode())
-    - [getAnimeReview()](getAnimeReview())
-    - [getMangaReview()](getMangaReview())
+    - [getReview()](getReview())
   - List
     - [getAllAnimeGenre()](getAllAnimeGenre())
     - [getAllMangaGenre()](getAllMangaGenre())
