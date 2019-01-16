@@ -9,6 +9,7 @@ Mal-scraper Wiki
     - [getStudioProducer()](getStudioProducer())
     - [getMagazine()](getMagazine())
     - [getGenre()](getGenre())
+    - [getReview()](getReview())
   - Additional Information
     - [getCharacterStaff()](getCharacterStaff())
     - [getStat()](getStat())
@@ -17,7 +18,8 @@ Mal-scraper Wiki
     - [getPeoplePicture()](getPeoplePicture())
     - [getVideo()](getVideo())
     - [getEpisode()](getEpisode())
-    - [getReview()](getReview())
+    - [getAnimeReview()](getAnimeReview())
+    - [getMangaReview()](getMangaReview())
   - List
     - [getAllAnimeGenre()](getAllAnimeGenre())
     - [getAllMangaGenre()](getAllMangaGenre())
