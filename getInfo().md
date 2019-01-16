@@ -49,6 +49,7 @@ related | array | An array of [related data model](#related-data-model)
 character | array | An array of [character data model](#character-data-model)
 staff | array | An array of [staff data model](#staff-data-model)
 song | array | An array of [song data model](#song-data-model)
+review | array | An array of [anime review data model](#anime-review-data-model)
 
 #### Manga Data Model
 Property | Type | Description
@@ -77,6 +78,7 @@ related | array | An array of [related data model](#related-data-model)
 character | array | An array of [character data model](#character-data-model)
 staff | array | An empty array
 song | array | An empty array
+review | array | An array of [manga review data model](#manga-review-data-model)
 
 #### Alternative Title Data Model
 Property | Type | Description
@@ -135,3 +137,27 @@ Property | Type | Description
 --- | --- | ---
 opening | array | An array of the opening song name
 closing | array | An array of the closing song name
+
+#### Anime Review Data Model
+Property | Type | Description
+--- | --- | ---
+id | string | ID of the review in MyAnimeList
+username | string | Username
+image | string | URL to the user image
+helpful | string | Number of user who vote helpful
+date | array | `date` and `time` as key array
+episode | string | Number of anime episode watched by the user
+score | array | `overall`, `story`, `animation`, `sound`, `character`, and `enjoyment` as key array
+review | string | Review content 
+
+#### Manga Review Data Model
+Property | Type | Description
+--- | --- | ---
+id | string | ID of the review in MyAnimeList
+username | string | Username
+image | string | URL to the user image
+helpful | string | Number of user who vote helpful
+date | array | `date` and `time` as key array
+chapter | string | Number of manga chapter read by the user
+score | array | `overall`, `story`, `art`, `character`, and `enjoyment` as key array
+review | string | Review content 
