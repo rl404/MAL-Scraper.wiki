@@ -50,6 +50,7 @@ character | array | An array of [character data model](#character-data-model)
 staff | array | An array of [staff data model](#staff-data-model)
 song | array | An array of [song data model](#song-data-model)
 review | array | An array of [anime review data model](#anime-review-data-model)
+recommendation | array | An array of [recommendation data model](#recommendation-data-model)
 
 #### Manga Data Model
 Property | Type | Description
@@ -79,6 +80,7 @@ character | array | An array of [character data model](#character-data-model)
 staff | array | An empty array
 song | array | An empty array
 review | array | An array of [manga review data model](#manga-review-data-model)
+recommendation | array | An array of [recommendation data model](#recommendation-data-model)
 
 #### Alternative Title Data Model
 Property | Type | Description
@@ -161,3 +163,11 @@ date | array | `date` and `time` as key array
 chapter | string | Number of manga chapter read by the user
 score | array | `overall`, `story`, `art`, `character`, and `enjoyment` as key array
 review | string | Review content 
+
+#### Recommendation Data Model
+Property | Type | Description
+--- | --- | ---
+id | string | ID of the anime or manga in MyAnimeList
+title | string | Name of the anime or manga
+image | string | Url to the anime or manga image
+user | string | Number of user who recommended the anime or manga
