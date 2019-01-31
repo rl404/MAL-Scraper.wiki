@@ -10,6 +10,7 @@ Mal-scraper Wiki
     - [getMagazine()](getMagazine())
     - [getGenre()](getGenre())
     - [getReview()](getReview())
+    - [getRecommendation()](getRecommendation())
   - Additional Information
     - [getCharacterStaff()](getCharacterStaff())
     - [getStat()](getStat())
@@ -20,12 +21,15 @@ Mal-scraper Wiki
     - [getEpisode()](getEpisode())
     - [getAnimeReview()](getAnimeReview()&getMangaReview())
     - [getMangaReview()](getAnimeReview()&getMangaReview())
+    - [getAnimeRecommendation()](getAnimeRecommendation()&getMangaRecommendation())
+    - [getMangaRecommendation()](getAnimeRecommendation()&getMangaRecommendation())
   - List
     - [getAllAnimeGenre()](getAllAnimeGenre())
     - [getAllMangaGenre()](getAllMangaGenre())
     - [getAllStudioProducer()](getAllStudioProducer())
     - [getAllMagazine()](getAllMagazine())
     - [getAllReview()](getAllReview())
+    - [getAllRecommendation()](getAllRecommendation())
   - Search
     - [searchAnime()](searchAnime())
     - [searchManga()](searchManga())
