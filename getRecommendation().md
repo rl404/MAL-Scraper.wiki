@@ -30,7 +30,7 @@ recommendation | array | An array with `username` and `recommendation` as key va
 Property | Type | Description
 --- | --- | ---
 liked | array | An array of [common data model](#common-data-model)
-recommendation | array | An array of [common data model]((#common-data-model)
+recommendation | array | An array of [common data model](#common-data-model)
 
 ##### Common Data Model
 Property | Type | Description
