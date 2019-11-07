@@ -1,5 +1,5 @@
 ### Description
-Getting user friend list from page like [this](https://myanimelist.net/animelist/rl404).
+Getting user anime/manga list from page like [this](https://myanimelist.net/animelist/rl404).
 
 ### Parameter
 Parameter | Type | Description
